@@ -1,3 +1,3 @@
 module github.com/sifatulrabbi/dsa-handbook
 
-go 1.22.4
+go 1.27.4
