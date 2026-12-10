@@ -14,8 +14,7 @@ func Solution(A []int) int {
 
 	for i := 0; i < len(A)-1; i++ {
 		left += A[i]
-		right := total - left
-		diff := left - right
+		diff := left - (total - left)
 		if diff < 0 {
 			diff = -diff
 		}
